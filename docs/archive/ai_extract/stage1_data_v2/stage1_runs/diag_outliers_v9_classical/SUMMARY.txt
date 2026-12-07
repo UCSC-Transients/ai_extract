@@ -1,0 +1,22 @@
+Stage 1 val outliers (filtered 606, seed 42, err >= 3 px)
+Algorithm: host-aware peaks + classical disagree fix; center_pred = classical
+
+Val gates (center_pred):
+  median: 0.38 px
+  p90: 1.06 px
+  n@5: 8 / 121
+
+Cases (see INDEX.txt for paths):
+  obs0423 err~23.4  galaxy core outside band, argmax~92
+  obs0708 err~19.8  peak on galaxy core ~46, true SN ~88
+  obs0688 err~13.5  faint bump on host
+  obs0460 err~12.2  faint bump, pred~90
+  obs0327 err~11.1  galaxy off-chip, pair outside window
+  obs0667 err~10.9  galaxy core ~40
+  obs0279 err~10.3  SN at 88 not in peak list (pair at galaxy)
+  obs0340 err~9.9   host-dominated
+
+Fixed by algorithm (no longer outliers):
+  obs0250, obs0752, obs0447, obs0754, obs0623, ...
+
+Each folder: *_2d_arms.png, *_column_cut.png, *_1d_profiles.png, *_residual_overlay.png, README.txt

@@ -1,0 +1,12 @@
+Stage 1 center training report
+run_dir: ai_extract/stage1_data_v2/stage1_runs/20260521_162658
+samples: 200
+best_val_mae_mean: 19.8054
+final_mae_mean: 19.8054
+final_mae_peaks: 19.8054
+final_mae_blue: 3.4783
+final_mae_red: 3.3909
+final_max_err: 30.1773
+final_p90_err: 8.6460
+final_p95_err: 10.0254
+center_y range: [65.00, 95.00] median=79.86

@@ -1,0 +1,11 @@
+n_cases=8
+err_threshold=3.0px (unless --val-idx/--base-idx)
+
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0423
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0708
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0688
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0460
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0327
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0667
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0279
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/stage1_runs/diag_outliers_v9_classical/diag_obs0340

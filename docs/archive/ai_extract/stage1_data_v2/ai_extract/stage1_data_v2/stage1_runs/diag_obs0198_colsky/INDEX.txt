@@ -1,0 +1,4 @@
+n_cases=1
+err_threshold=5.0px (unless --val-idx/--base-idx)
+
+/Users/rfoley/ai_extract/ai_extract/stage1_data_v2/ai_extract/stage1_data_v2/stage1_runs/diag_obs0198_colsky/diag_obs0198

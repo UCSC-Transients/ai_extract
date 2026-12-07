@@ -1,0 +1,321 @@
+{
+  "changed_python_files": [
+    {
+      "path": "ai_extract/batch_generate_spectra.py",
+      "status": "modified",
+      "sha256": "6feb127aa93778eca398c9d53ec69bdcacaf45e7980a365a5cfb76debfacb131"
+    },
+    {
+      "path": "ai_extract/cache_trace_param_targets.py",
+      "status": "modified",
+      "sha256": "bcffd796b398f9982e512bd69d9156137fa8219b180b76b2f3b284b1f04c53cb"
+    },
+    {
+      "path": "ai_extract/extraction.py",
+      "status": "new",
+      "sha256": "77b83b581aaa4ea7693309a1257f895d6ca4606db83a6bc48707020e35ac8185"
+    },
+    {
+      "path": "ai_extract/measurement.py",
+      "status": "new",
+      "sha256": "49e2706b5c15db15bfe64bcf265511d0844c71ea69ac69699be16da5e0d5d0ae"
+    },
+    {
+      "path": "ai_extract/models/checkpoint_bridge.py",
+      "status": "modified",
+      "sha256": "25834d8c799902e29ae8b794f34a3c8af4b7a751b8ab5e3c8cc64077b1402120"
+    },
+    {
+      "path": "ai_extract/models/spectrum_extraction_vit.py",
+      "status": "modified",
+      "sha256": "567a4d1a864ab64f2a0f15efaf80a382071dbb7ee6a57b99cfb53519576ce3f8"
+    },
+    {
+      "path": "ai_extract/models/stage3_spectrum_model.py",
+      "status": "modified",
+      "sha256": "ef5ae5c053ce301a811e4e979d0e161f627c6621b1ffce48f1c555250d18af7c"
+    },
+    {
+      "path": "ai_extract/models/trace_param_vit.py",
+      "status": "modified",
+      "sha256": "c2bb67d718c2010abb5ccfa8a7dc1227648bf2bdfe42564748ab53442c7eea95"
+    },
+    {
+      "path": "ai_extract/run_stage2.py",
+      "status": "modified",
+      "sha256": "38b70dfabcd432299b214922537394ebf3305cb57e1ae44dba63b1cccd73c4e6"
+    },
+    {
+      "path": "ai_extract/run_stage3.py",
+      "status": "modified",
+      "sha256": "9b8672d1d7652351d93bed11611be74ea4b8fe514a500b367d84341e23dbd4da"
+    },
+    {
+      "path": "ai_extract/run_stage4.py",
+      "status": "modified",
+      "sha256": "4446854b8d30f0d6fbf819795ab70452ca4919298b9e4966b74431644fdd0822"
+    },
+    {
+      "path": "ai_extract/synthetic/generate.py",
+      "status": "modified",
+      "sha256": "d40318677fea67fdcc4e9f7e1fc7ffbc14815f1fd62f025eeaa8a09aa9e411bf"
+    },
+    {
+      "path": "ai_extract/synthetic/regime_batch.py",
+      "status": "modified",
+      "sha256": "16f920460fef873ceecb39548164a62327cdf9509481a66c4ed6dbc18107a683"
+    },
+    {
+      "path": "ai_extract/tools/diagnose_extraction.py",
+      "status": "new",
+      "sha256": "d29568b76b557d279b7d202588957346869068dcc7daab65af478e30438a2417"
+    },
+    {
+      "path": "ai_extract/tools/diagnose_geometry.py",
+      "status": "new",
+      "sha256": "df741d157d88a9f56319c0aa21b9d65cc85f1da0c37ececb5639afe0c90e871a"
+    },
+    {
+      "path": "ai_extract/tools/residual_gate_eval.py",
+      "status": "new",
+      "sha256": "5b7d4c265e5d49aa1786fa491cde73e4516ade2eb5ae33845d8c35cd11e05389"
+    },
+    {
+      "path": "ai_extract/train_stage1.py",
+      "status": "modified",
+      "sha256": "8791fd6ef5a0da7cf1e1d86e2e981598d1bea3204d73d82ebcc870a85eede294"
+    },
+    {
+      "path": "ai_extract/train_stage3.py",
+      "status": "modified",
+      "sha256": "56729a02a3d0efe51581f784f7d65378b9f8ece0dffa2a07a9c4cef74e06e7d1"
+    },
+    {
+      "path": "ai_extract/train_stage3_spectrum.py",
+      "status": "modified",
+      "sha256": "8e83cc9574af6d29f200ec29dc2c6750d8b8bde386b7c236d46951f04442f6f8"
+    },
+    {
+      "path": "ai_extract/train_stage4.py",
+      "status": "modified",
+      "sha256": "6ccdf1dd16f8247ebe9ab16c5e9a35d2bbff81e8767953a81de35cbcb1dc4147"
+    },
+    {
+      "path": "ai_extract/train_stage5.py",
+      "status": "modified",
+      "sha256": "f5de8de937ec55b5ce12bbd2e424414c817f3ab7cd38185fa4f700e7fc9d260b"
+    },
+    {
+      "path": "ai_extract/training/checkpoints.py",
+      "status": "new",
+      "sha256": "a72d87d9e626d759ffe89edbe0b5555dc06a50aea501b5f4c3d91b24f378a4c7"
+    },
+    {
+      "path": "ai_extract/training/galaxy_aperture.py",
+      "status": "modified",
+      "sha256": "35546f5e64b5853e8d5dd2a3f5f31fa54549dc526753f32049dd22f7843a8177"
+    },
+    {
+      "path": "ai_extract/training/geometry_metrics.py",
+      "status": "new",
+      "sha256": "ef1f1e53d4719905eb2c8a3d7e64c32c3fd00d71e6c7fc3cc2a50bc851e5fbab"
+    },
+    {
+      "path": "ai_extract/training/paths.py",
+      "status": "modified",
+      "sha256": "62a158263528d2c0ff4d816f0f21e5a0b7baa7fca7fac0947e9e2d77d83ab413"
+    },
+    {
+      "path": "ai_extract/training/provenance.py",
+      "status": "new",
+      "sha256": "81e1fcde0ab6ca5fbc6d0fe174283f626ef3c9830f2010087ec04fff5b3917d9"
+    },
+    {
+      "path": "ai_extract/training/residual_gates.py",
+      "status": "modified",
+      "sha256": "b13e0726877c91d3ed0d1dd3863636fc6f39b6e4e8ea0aa008233a9a924c81c9"
+    },
+    {
+      "path": "ai_extract/training/sn_spectrum_aperture_loss.py",
+      "status": "modified",
+      "sha256": "52d6116e9f499c8dc1378d6e4ebc773c73b094291547959b589d15a19793a2db"
+    },
+    {
+      "path": "ai_extract/training/stage1_trainer.py",
+      "status": "modified",
+      "sha256": "d07be8e165921d8cacedf574be09c22ff5b61d9671e96c246100355223b045c8"
+    },
+    {
+      "path": "ai_extract/training/stage2_trainer.py",
+      "status": "modified",
+      "sha256": "d6123f41cbf28cf5b3b102f53560f9a1fc5bcfcae6b537fb8558c96d111eae04"
+    },
+    {
+      "path": "ai_extract/training/stage3_trainer.py",
+      "status": "modified",
+      "sha256": "f6a97beac419f8d8ba3623a6b9bd86be024523b828d34088650db751f2f667cd"
+    },
+    {
+      "path": "ai_extract/training/stage4_bg_center_column_loss.py",
+      "status": "modified",
+      "sha256": "73538fc32727aea59407d3ceb3288cfb05e51642f3cb7e7b8935179ba31d5e21"
+    },
+    {
+      "path": "ai_extract/training/stage4_bg_loss.py",
+      "status": "modified",
+      "sha256": "b522a93056a2ec1c5a2601cef7dcb1dfcb2ab872a763dd5a24747de3ebfd1cc9"
+    },
+    {
+      "path": "ai_extract/training/stage4_bg_regime.py",
+      "status": "modified",
+      "sha256": "fa3b0f2803296ade2c10c1cbd802cd7080ccdc90a55b057ef32237e241bdcd05"
+    },
+    {
+      "path": "ai_extract/training/stage4_extraction.py",
+      "status": "modified",
+      "sha256": "6e4c56617517d5dc5933480f1d65822d39bb704460cdd6193b1c7e868d1eceeb"
+    },
+    {
+      "path": "ai_extract/training/stage4_trainer.py",
+      "status": "modified",
+      "sha256": "20b703c13e44ccc68532b12abd353ebb1ea52f2f73822e920cbc8e70fd84caf7"
+    },
+    {
+      "path": "ai_extract/training/stage5_loss.py",
+      "status": "modified",
+      "sha256": "3b421540e5463083009a313a1f084517147a533d6aaad92f6488eb5f09e6b5f3"
+    },
+    {
+      "path": "ai_extract/training/stage5_trainer.py",
+      "status": "modified",
+      "sha256": "2d0699597b15a3aeb38288787861e23252c5c25d490b428bd341b9c91a66401c"
+    },
+    {
+      "path": "ai_extract/training/synthetic_bg_truth.py",
+      "status": "modified",
+      "sha256": "c45e6ed64f776cc909131fc8517d5f221c02ee28d4a76ab6bf4b89fd29d1024b"
+    },
+    {
+      "path": "ai_extract/utils/apall_wrapper.py",
+      "status": "modified",
+      "sha256": "b662cb2dc2c0e992b8fa8a0cc65306fab00d95d88fba89300fc91ce5a75f5f4d"
+    },
+    {
+      "path": "ai_extract/utils/aperture_extraction.py",
+      "status": "modified",
+      "sha256": "dca811eb4c5b97e44264a39f64bfec538474caee07baa99e609861aa2e373909"
+    },
+    {
+      "path": "ai_extract/utils/simple_apall.py",
+      "status": "modified",
+      "sha256": "3a5288b8f67a9855e37fbef89e752841402aea39f0df47a938b89d4bd193b7e2"
+    },
+    {
+      "path": "ai_extract/validation/science_metrics.py",
+      "status": "new",
+      "sha256": "d5d639ad822f80f53586c179aa4d80f22f0544c8db5d92b6441bd20017e6d7f8"
+    },
+    {
+      "path": "tests/conftest.py",
+      "status": "modified",
+      "sha256": "1a5d5514388860b996691f5ffc41a7c25246f08287e003a542f478e3e366cca6"
+    },
+    {
+      "path": "tests/stage1/test_apall_trace.py",
+      "status": "modified",
+      "sha256": "d2733862cb41b34864a28d15e2368474527749937c782390aa91a0f101bf9ca2"
+    },
+    {
+      "path": "tests/stage1/test_functional_learning.py",
+      "status": "modified",
+      "sha256": "98ea44541dd440f4a597d15438458344ca09855c026c44b67b7a07de2d56aa8a"
+    },
+    {
+      "path": "tests/stage1/test_smoke_train.py",
+      "status": "modified",
+      "sha256": "76afda7efe7fbe8acfa4af9e4ab2622fa1b558e4b681ccbc13650266c2f706f3"
+    },
+    {
+      "path": "tests/stage1/test_stage2_ckpt_load.py",
+      "status": "modified",
+      "sha256": "a9b0005ef2ff24c99891a8726fe91ae91c69225ceff6faa082cad6dae774e330"
+    },
+    {
+      "path": "tests/stage4/test_bg_aperture_metrics.py",
+      "status": "modified",
+      "sha256": "99f52f6e6df496661f2679bc45b79cd4bc306c1d3f209c2430a2277a5022bd92"
+    },
+    {
+      "path": "tests/stage4/test_bg_spatial_profile_plot.py",
+      "status": "modified",
+      "sha256": "47235562bb83293683b672bf6ef164eb24a38926bb02353aed9d7bab46dacb59"
+    },
+    {
+      "path": "tests/stage4/test_galaxy_aperture.py",
+      "status": "modified",
+      "sha256": "300db858eae3bfe121a79e5fcaf267852fdea9a5ea6b1d00f744b1621b3122eb"
+    },
+    {
+      "path": "tests/stage4/test_per_arm_geometry.py",
+      "status": "modified",
+      "sha256": "c2f02249d19ee5a9da05f507bca92415d5d91f08da7f273201911bbdb05b7591"
+    },
+    {
+      "path": "tests/stage4/test_sky_truth_2d.py",
+      "status": "modified",
+      "sha256": "e30c00ecfb454f972fa547c58fe2b58cbab27b976805f344bab86df9767fc0af"
+    },
+    {
+      "path": "tests/stage4/test_stage4_loss.py",
+      "status": "modified",
+      "sha256": "5cb0b533234f8b361833b1f12bfef83d355fc9345c6475d08e511d0b717bc11c"
+    },
+    {
+      "path": "tests/stage5/test_sn_spectrum_aperture_loss.py",
+      "status": "modified",
+      "sha256": "5180450cb5c105df9260db197c87602374087a944e3e2d53591a0772a8aa6334"
+    },
+    {
+      "path": "tests/stage5/test_stage5_init_and_flux.py",
+      "status": "modified",
+      "sha256": "564486f22ac13c8650cc74f087141f1f6f4fa1ec01b31fed41428cca218b7996"
+    },
+    {
+      "path": "tests/synthetic/test_flux_scaling.py",
+      "status": "modified",
+      "sha256": "8736ef08721c66a2277ff03564076e0917312fbecd196f5d56e0ae3e292dadf7"
+    },
+    {
+      "path": "tests/test_evaluator_contract.py",
+      "status": "new",
+      "sha256": "0147582b57ccb76e089498789e2da6d99f3460dc16410a505c3f56c2a2ed7ada"
+    },
+    {
+      "path": "tests/test_experiment_integrity.py",
+      "status": "new",
+      "sha256": "b78fcfc5849db1b5e9be4ce4bbc83e7896050de1e1213fbcbd022a44d435f171"
+    },
+    {
+      "path": "tests/test_extraction_contract.py",
+      "status": "new",
+      "sha256": "56af6691b2ebeac305a737aeda0013c7dfe1bc237eacc0c9223b11ab77e40de9"
+    },
+    {
+      "path": "tests/test_extraction_diagnostics.py",
+      "status": "new",
+      "sha256": "bc91213088766acf7af64f440277ecc0bfa14b6a6c50c0c6de8ccccc31b4b350"
+    },
+    {
+      "path": "tools/regenerate_artificial_data.py",
+      "status": "modified",
+      "sha256": "142e0cc1ae70d5b2a186474faab29a33884c35693296142d493a1a1c0c30b4c0"
+    },
+    {
+      "path": "tools/residual_gate_eval.py",
+      "status": "modified",
+      "sha256": "06e3f40866e38df981e53b66436e829b5cb92eec140ec504d9355e3e6bc2a882"
+    }
+  ],
+  "removed_python_files_manifest": "cleanup_manifest_2026-12-07.json",
+  "note": "Original content is recoverable from the external pre-repair archive."
+}

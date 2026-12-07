@@ -1,0 +1,9 @@
+Generator diagnostic report
+root: /Users/rfoley/ai_extract/ai_extract/stage1_data
+labels rows (sample): 30
+sn_gal_ratio: min=2.999e-02 median=1.054e-01 max=9.487e-01
+scenarios: {'galaxy_trace_candidate': 13, 'mixed_flux_wide_sep': 12, 'mixed_flux': 5}
+|sn_pos-gal_pos|: median=20.33 max=69.15
+sample spectra/obs0001b.fits: neg_pixels=7618 nan=0 shape=(160, 1200)
+input_params rows: 30
+center_y: [74.67, 87.26]

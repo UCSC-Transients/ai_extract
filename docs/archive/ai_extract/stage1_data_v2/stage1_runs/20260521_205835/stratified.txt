@@ -1,0 +1,5 @@
+Stratified max-error by scenario:
+  gal_brighter_than_sn: n=42 mean=nan p90=nan
+  galaxy_trace_candidate: n=253 mean=nan p90=nan
+  mixed_flux: n=142 mean=nan p90=nan
+  mixed_flux_wide_sep: n=363 mean=nan p90=nan

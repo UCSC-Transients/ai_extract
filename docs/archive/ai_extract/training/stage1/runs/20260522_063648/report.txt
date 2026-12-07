@@ -1,0 +1,14 @@
+Stage 1 center training report (tail-focused metrics)
+run_dir: ai_extract/stage1_data_v2/stage1_runs/20260522_063648
+checkpoint_metric: p90
+samples: 606
+best_p90: 1.0648
+final_median_max_err: 0.3781
+final_p90_max_err: 1.0648
+final_mae_reg: 1.2883
+final_mae_blue: 1.2883
+final_mae_red: 1.2883
+final_max_err: 23.3946
+final_n_tail_3px: 8
+final_n_tail_5px: 8
+center_y range: [68.35, 91.96] median=80.47

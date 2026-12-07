@@ -1,0 +1,30 @@
+# Data and run products belong in AIEXTRACT_WORKSPACE, outside this checkout.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+build/
+dist/
+*.egg-info/
+*.pt
+*.pth
+*.fits
+*.npz
+!tests/fixtures/*.npz
+artificial_data/
+stage1_data*/
+training/stage*/
+ai_extract/training/stage*/
+runs/
+plots/
+diagnostics/
+*.log
+.artifacts/
+# Preserve historical documents even under old artifact-directory names.
+!docs/archive/
+!docs/archive/**/
+!docs/archive/**/*.md
+!docs/archive/**/*.txt

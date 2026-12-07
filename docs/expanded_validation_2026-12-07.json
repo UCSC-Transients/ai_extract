@@ -1,0 +1,427 @@
+{
+  "status": "Diagnostic baseline; science requirements not met; no commit approval",
+  "protocol": {
+    "dataset_id": "97455e91eefe99e49f67488b7f607a1901e692f58c90451a6cdc93c2bb104fe1",
+    "seed": 9042,
+    "bin_pixels": 50,
+    "checkpoint_sha256": {
+      "stage4": "78875e7043ed7d0e567b63c04a0a633f5c4fc9861d8b10da047a71a20e733025",
+      "stage5": "4fdb1aea4610851d396fbdc386bda473384ed7b1d6ea056b7acd6e25393c2f10"
+    },
+    "checkpoints": {
+      "stage4": ".artifacts/diagnostic_checkpoints/stage4.pt",
+      "stage5": ".artifacts/diagnostic_checkpoints/stage5.pt"
+    },
+    "oracle_inputs": [
+      "trace",
+      "seeing",
+      "scenario context"
+    ],
+    "split": "validation templates; fresh diagnostic objects",
+    "holdout_opened": false,
+    "human_failure_rate_assessed": false,
+    "target_identification_assessed": false,
+    "diagnostic_version": 2,
+    "native_bin_pixels": 1,
+    "coarse_check_is_agreed_release_criterion": false,
+    "image_panels": [
+      "input including host and sky",
+      "input minus fitted background"
+    ],
+    "spectrum_display": "all native pixels; residual panel also overlays coarse means",
+    "success_field_meaning": "legacy numerical-validity flag only, never a science pass",
+    "preserved_checkpoint_copies": {
+      "stage4": "/Users/rfoley/ai_extract/.artifacts/diagnostic_checkpoints/stage4.pt",
+      "stage5": "/Users/rfoley/ai_extract/.artifacts/diagnostic_checkpoints/stage5.pt",
+      "stage1": "/Users/rfoley/ai_extract/.artifacts/diagnostic_checkpoints/stage1.pt",
+      "stage2": "/Users/rfoley/ai_extract/.artifacts/diagnostic_checkpoints/stage2.pt",
+      "stage3": "/Users/rfoley/ai_extract/.artifacts/diagnostic_checkpoints/stage3.pt"
+    },
+    "source_sha256": {
+      "ai_extract/tools/diagnose_extraction.py": "d29568b76b557d279b7d202588957346869068dcc7daab65af478e30438a2417",
+      "ai_extract/tools/diagnose_geometry.py": "df741d157d88a9f56319c0aa21b9d65cc85f1da0c37ececb5639afe0c90e871a",
+      "ai_extract/utils/simple_apall.py": "3a5288b8f67a9855e37fbef89e752841402aea39f0df47a938b89d4bd193b7e2",
+      "tests/test_extraction_diagnostics.py": "bc91213088766acf7af64f440277ecc0bfa14b6a6c50c0c6de8ccccc31b4b350",
+      "ai_extract/extraction.py": "77b83b581aaa4ea7693309a1257f895d6ca4606db83a6bc48707020e35ac8185",
+      "ai_extract/synthetic/generate.py": "d40318677fea67fdcc4e9f7e1fc7ffbc14815f1fd62f025eeaa8a09aa9e411bf"
+    }
+  },
+  "summary": {
+    "stage4": {
+      "n": 72,
+      "finite_extractions": 72,
+      "numerical_failures": 0,
+      "relative_passes": 11,
+      "relative_failures": 61,
+      "bin_pixels": 50,
+      "native_relative_passes": 0,
+      "native_relative_failures": 72,
+      "all_objects_pass_50pixel_check": false,
+      "contaminated_or_failed": 58
+    },
+    "stage5": {
+      "n": 72,
+      "finite_extractions": 72,
+      "numerical_failures": 0,
+      "relative_passes": 12,
+      "relative_failures": 60,
+      "bin_pixels": 50,
+      "native_relative_passes": 0,
+      "native_relative_failures": 72,
+      "all_objects_pass_50pixel_check": false,
+      "contaminated_or_failed": 58
+    },
+    "fixed_baseline": {
+      "n": 72,
+      "finite_extractions": 72,
+      "numerical_failures": 0,
+      "relative_passes": 12,
+      "relative_failures": 60,
+      "bin_pixels": 50,
+      "native_relative_passes": 0,
+      "native_relative_failures": 72,
+      "all_objects_pass_50pixel_check": false,
+      "contaminated_or_failed": 60
+    }
+  },
+  "by_scenario": [
+    {
+      "stage": "fixed_baseline",
+      "scenario": "faint_on_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 11.547339846876975,
+      "control_relative_passes": 7,
+      "median_control_pull_rms": 1.0036311401905358,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "fixed_baseline",
+      "scenario": "isolated",
+      "n": 12,
+      "relative_passes": 12,
+      "host_above_5percent": 0,
+      "median_host_fraction": 0.0,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 1.0019185896021585,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "fixed_baseline",
+      "scenario": "masked_cosmics",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.24335699764422924,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 0.9921256991483933,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "fixed_baseline",
+      "scenario": "nuclear",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 30.810625148653966,
+      "control_relative_passes": 3,
+      "median_control_pull_rms": 0.9965935072942309,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "fixed_baseline",
+      "scenario": "offset_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.7637334265416382,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 0.9998598469503139,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "fixed_baseline",
+      "scenario": "tilted_sky",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.20629068689257837,
+      "control_relative_passes": 8,
+      "median_control_pull_rms": 0.996256497049131,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "faint_on_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 3.8013028413265904,
+      "control_relative_passes": 2,
+      "median_control_pull_rms": 1.000190312218085,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "isolated",
+      "n": 12,
+      "relative_passes": 11,
+      "host_above_5percent": 0,
+      "median_host_fraction": 0.0,
+      "control_relative_passes": 11,
+      "median_control_pull_rms": 1.002391499430175,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "masked_cosmics",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.21220923112718781,
+      "control_relative_passes": 11,
+      "median_control_pull_rms": 0.9948528754991454,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "nuclear",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 12.911922861813215,
+      "control_relative_passes": 1,
+      "median_control_pull_rms": 0.9890336048082555,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "offset_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.2033241736886155,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 1.0033038331321926,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage4",
+      "scenario": "tilted_sky",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 10,
+      "median_host_fraction": 0.16109309847954062,
+      "control_relative_passes": 6,
+      "median_control_pull_rms": 1.0003799462832472,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "faint_on_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 4.206576930543375,
+      "control_relative_passes": 4,
+      "median_control_pull_rms": 1.010826807608495,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "isolated",
+      "n": 12,
+      "relative_passes": 12,
+      "host_above_5percent": 0,
+      "median_host_fraction": 0.0,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 0.9969024861960998,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "masked_cosmics",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.24755571207393304,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 0.9914118592266838,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "nuclear",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 14.573803494346313,
+      "control_relative_passes": 3,
+      "median_control_pull_rms": 0.9906559889086317,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "offset_host",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 12,
+      "median_host_fraction": 0.21508889724981833,
+      "control_relative_passes": 12,
+      "median_control_pull_rms": 0.9979011418810447,
+      "native_relative_passes": 0
+    },
+    {
+      "stage": "stage5",
+      "scenario": "tilted_sky",
+      "n": 12,
+      "relative_passes": 0,
+      "host_above_5percent": 10,
+      "median_host_fraction": 0.18070311331549727,
+      "control_relative_passes": 8,
+      "median_control_pull_rms": 0.9980240842962643,
+      "native_relative_passes": 0
+    }
+  ],
+  "geometry": {
+    "stage1_center_error": {
+      "n": 72,
+      "nonfinite": 0,
+      "median": 8.53902637595786,
+      "p90": 12.66338286631472,
+      "above_1px": 71
+    },
+    "classical_center_error": {
+      "n": 72,
+      "nonfinite": 0,
+      "median": 0.8317876010841445,
+      "p90": 11.668588358520239,
+      "above_1px": 32
+    },
+    "stage2_oracle_p90": {
+      "n": 72,
+      "nonfinite": 15,
+      "median": 0.7709269697533735,
+      "p90": null,
+      "above_1px": 32
+    },
+    "stage2_learned_center_p90": {
+      "n": 72,
+      "nonfinite": 24,
+      "median": 5.049078445071248,
+      "p90": null,
+      "above_1px": 50
+    },
+    "stage3_trace_p90": {
+      "n": 72,
+      "nonfinite": 0,
+      "median": 9.743862740433723,
+      "p90": 13.957765193146779,
+      "above_1px": 72
+    },
+    "provenance": {
+      "dataset_id": "97455e91eefe99e49f67488b7f607a1901e692f58c90451a6cdc93c2bb104fe1",
+      "holdout_opened": false,
+      "checkpoint_sha256": {
+        "stage1": "3b5ae48275b1d596a7162d470e6de1e480efd1f6475a6b389ebde899d37f667a",
+        "stage2": "90cd25b1589dc852f29a8274903f51b872e6af55feb7f2542ad640137ca7efbf",
+        "stage3": "cf5dcd3da4b51cd86da25881fae0c1d1c657b40012705639c76ef94b27ce217b"
+      }
+    }
+  },
+  "verification": {
+    "tests_passed": 190,
+    "warnings": 2,
+    "elapsed_seconds": 52.54,
+    "log_sha256": "a95978ab15d54b5aa464a44dfea5bd83df5f62e7f27f25de33e86350aa12fffe",
+    "execution": "source checkout, not a rebuilt installed wheel",
+    "extraction_records": 216,
+    "unique_objects": 72,
+    "plots": 216,
+    "npz_files": 216,
+    "replot_arrays_unchanged": true
+  },
+  "limitations": [
+    "Frozen one-epoch checkpoints",
+    "Oracle geometry and context for stages 4/5",
+    "One source and one host validation template",
+    "Balanced challenge suite, not population-rate estimate",
+    "Conditional uncertainties exclude background-fit uncertainty",
+    "No human-reference or target-identity assessment"
+  ],
+  "plot_review_independent_checks": {
+    "independently_checked_spectra": 216,
+    "all_coarse_metric_pass_flags_agree": true,
+    "native_passes": {
+      "fixed_baseline": 0,
+      "stage4": 0,
+      "stage5": 0
+    },
+    "stage5_median_pixel_snr_by_scenario": {
+      "faint_on_host": {
+        "min": 6.5892129633688326,
+        "median": 15.06785366254337,
+        "max": 24.1486600494825
+      },
+      "isolated": {
+        "min": 20.04031233208458,
+        "median": 53.429986734918344,
+        "max": 97.4576619232788
+      },
+      "masked_cosmics": {
+        "min": 16.110791573583537,
+        "median": 43.96758159868985,
+        "max": 84.11633668139339
+      },
+      "nuclear": {
+        "min": 4.277878606812041,
+        "median": 9.719362855448141,
+        "max": 15.074075234908143
+      },
+      "offset_host": {
+        "min": 18.262965156992905,
+        "median": 49.61387717347033,
+        "max": 96.47771144929925
+      },
+      "tilted_sky": {
+        "min": 11.516244815348408,
+        "median": 30.570152727484945,
+        "max": 55.085601179827776
+      }
+    },
+    "first_object_host_to_source_by_scenario": [
+      {
+        "scenario": "isolated",
+        "integrated_host_to_source": 0.0
+      },
+      {
+        "scenario": "offset_host",
+        "integrated_host_to_source": 5.000000000000001
+      },
+      {
+        "scenario": "faint_on_host",
+        "integrated_host_to_source": 49.99999999999999
+      },
+      {
+        "scenario": "nuclear",
+        "integrated_host_to_source": 99.99999999999999
+      },
+      {
+        "scenario": "tilted_sky",
+        "integrated_host_to_source": 5.0
+      },
+      {
+        "scenario": "masked_cosmics",
+        "integrated_host_to_source": 4.999999999999999
+      }
+    ],
+    "input_image_component_closure": {
+      "arms_checked": 144,
+      "description": "RMS of (input - independent source - host - sky)/sqrt(variance), excluding masked cosmic rays",
+      "minimum": 0.996458330530035,
+      "median": 0.9996919295553008,
+      "maximum": 1.005165744151343
+    }
+  }
+}

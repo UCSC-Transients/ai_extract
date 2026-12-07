@@ -1,0 +1,29 @@
+name: Tests
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e '.[dev]'
+      - run: ruff check ai_extract tools tests
+      - run: pytest -q
+      - name: Bounded synthetic pipeline smoke
+        shell: bash
+        run: |
+          export AIEXTRACT_WORKSPACE="$RUNNER_TEMP/aiextract-smoke"
+          python -m ai_extract.batch_generate_spectra --n 6 --seed 42 --output-dir "$AIEXTRACT_WORKSPACE/artificial_data"
+          python -m ai_extract.train_stage1 --epochs 1 --device cpu
+          python -m ai_extract.cache_trace_param_targets --random-trials 1 --coordinate-passes 1
+          python -m ai_extract.train_stage2 --epochs 1 --device cpu
+          python -m ai_extract.train_stage3 --epochs 1 --device cpu
+          python -m ai_extract.train_stage4 --epochs 1 --device cpu --oracle-training --skip-diags --train-steps-per-epoch 2
+          python -m ai_extract.train_stage5 --epochs 1 --device cpu --oracle-training --skip-diags
